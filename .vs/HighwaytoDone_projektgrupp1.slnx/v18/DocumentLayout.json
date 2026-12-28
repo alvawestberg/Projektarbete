@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\documentation\\arbetsf\u00F6rdelning.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:documentation\\arbetsf\u00F6rdelning.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\documentation\\testplan.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:documentation\\testplan.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\documentation\\design.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:documentation\\design.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\documentation\\kravspecifikation.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:documentation\\kravspecifikation.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\services\\concertmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:services\\concertmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\services\\taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:services\\taskmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\models\\priority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:models\\priority.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\models\\concert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:models\\concert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|c:\\users\\alva westberg\\downloads\\projektarbete\\highwaytodone_projektgrupp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0363C4E-513F-491C-B3B3-8843C855FD05}|HighwaytoDone_projektgrupp1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Arbetsf\u00F6rdelning.md",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Arbetsf\u00F6rdelning.md",
+              "RelativeDocumentMoniker": "Documentation\\Arbetsf\u00F6rdelning.md",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Arbetsf\u00F6rdelning.md",
+              "RelativeToolTip": "Documentation\\Arbetsf\u00F6rdelning.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-28T11:23:05.022Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Testplan.md",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Testplan.md",
+              "RelativeDocumentMoniker": "Documentation\\Testplan.md",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Testplan.md",
+              "RelativeToolTip": "Documentation\\Testplan.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-28T11:22:44.786Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Design.md",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Design.md",
+              "RelativeDocumentMoniker": "Documentation\\Design.md",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Design.md",
+              "RelativeToolTip": "Documentation\\Design.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-28T11:22:28.837Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Kravspecifikation.md",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Kravspecifikation.md",
+              "RelativeDocumentMoniker": "Documentation\\Kravspecifikation.md",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Documentation\\Kravspecifikation.md",
+              "RelativeToolTip": "Documentation\\Kravspecifikation.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-12-28T11:22:07.506Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ConcertManager.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Services\\ConcertManager.cs",
+              "RelativeDocumentMoniker": "Services\\ConcertManager.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Services\\ConcertManager.cs",
+              "RelativeToolTip": "Services\\ConcertManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:17:40.359Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TaskManager.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Services\\TaskManager.cs",
+              "RelativeDocumentMoniker": "Services\\TaskManager.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Services\\TaskManager.cs",
+              "RelativeToolTip": "Services\\TaskManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:17:20.763Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Status.cs",
+              "RelativeDocumentMoniker": "Models\\Status.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Status.cs",
+              "RelativeToolTip": "Models\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:16:29.078Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:16:06.343Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Priority.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Priority.cs",
+              "RelativeDocumentMoniker": "Models\\Priority.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Priority.cs",
+              "RelativeToolTip": "Models\\Priority.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:15:51.041Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Concert.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Concert.cs",
+              "RelativeDocumentMoniker": "Models\\Concert.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Concert.cs",
+              "RelativeToolTip": "Models\\Concert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:15:27.761Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "Models\\Task.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Models\\Task.cs",
+              "RelativeToolTip": "Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:14:31.434Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Alva Westberg\\Downloads\\Projektarbete\\HighwaytoDone_projektgrupp1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T11:11:35.135Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
