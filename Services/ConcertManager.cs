@@ -45,5 +45,26 @@ namespace HighwaytoDone_projektgrupp1.Services
                 concerts.Add(concert);
             }
         }
+
+        public List<string> FindConcertConflicts()
+        {
+            List<string> conflicts = new List<string>();
+
+            for (int i = 0; i < concerts.Count; i++)
+            {
+                for (int j = i + 1; j < conerts.Count; j++)
+                {
+                    if (concerts[i].Datum == concerts[j].Datum &&
+                        concerts[i].Tid == concerts[j].Tid)
+                    {
+                        string conflict = concerts[i].Band + " och " + concerts[j].Band + " spelar samtidigt.";
+
+                        conflicts.Add(conflict);
+                    }
+                }
+            }
+
+            return conflicts;
+        }
     }
 }
