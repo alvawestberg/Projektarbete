@@ -4,7 +4,11 @@ using System.Text;
 
 namespace HighwaytoDone_projektgrupp1.Models
 {
-    internal class Priority
+   public enum Priority
     {
+        Low=1,
+        Medium=2,
+        High=3
     }
 }
+

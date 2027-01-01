@@ -4,7 +4,12 @@ using System.Text;
 
 namespace HighwaytoDone_projektgrupp1.Models
 {
-    internal class Category
+    public enum Category
     {
+        Tickets=1,
+        Travel=2,
+        Other=3
     }
 }
+    
+
