@@ -12,7 +12,7 @@ namespace HighwaytoDone_projektgrupp1.Models
         public Priority Priority{get;set; }=Priority.Low;
         public Category Category{get;set; }=Category.Other; 
         public Status Status{get;set;}=Status.NotStarted;
-        public DateTime? DeadLine{get;set; }
+        public DateTime? Deadline{get;set; }
         public int? EventId {get;set; }
 
     }
